@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Tool - Voice, Image, Video</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>AI Tool Hub</h1>
+        <button id="themeToggle">🌙 Dark Mode</button>
+    </header>
+
+    <main class="container">
+        <!-- Voice Conversion Section -->
+        <section class="card">
+            <h2>Voice Conversion</h2>
+            <button id="startVoice">🎤 Start Recording</button>
+            <p id="voiceText">Speak to convert...</p>
+            <select id="voiceType">
+                <option value="male">Male Voice</option>
+                <option value="female">Female Voice</option>
+            </select>
+            <button id="convertVoice">Convert to Speech</button>
+            <audio id="audioPlayer" controls></audio>
+        </section>
+
+        <!-- Image Processing Section -->
+        <section class="card">
+            <h2>Image AI Processing</h2>
+            <input type="file" id="imageUpload" accept="image/*">
+            <button id="processImage">Process Image (AI Edit)</button>
+            <div class="image-preview">
+                <img id="originalImg" alt="Original">
+                <img id="processedImg" alt="Processed">
+            </div>
+        </section>
+
+        <!-- Video Making Section -->
+        <section class="card">
+            <h2>Video Making</h2>
+            <input type="text" id="videoText" placeholder="Enter video description">
+            <input type="file" id="videoImages" accept="image/*" multiple>
+            <button id="makeVideo">Generate Video</button>
+            <video id="videoPlayer" controls></video>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
